@@ -1,0 +1,6 @@
+{
+  "name": "Zaytoon Living — Luxury Furniture Showroom, Islamabad",
+  "description": "Handcrafted solid walnut and bespoke upholstered furniture showroom in F-6 Markaz, Islamabad, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
